@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**VishwakSai1805/VishwakSai1805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Gudivada Vishwak Sai
 
-Here are some ideas to get you started:
+*Every project is a new start.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<br>
+
+```text
+╭─ vishwak@omarchy ~ ────────────────────────────────────────────────────────╮
+│                                                                            │
+│      @@@@@@@@@@@@@@@        Subject:     Gudivada Vishwak Sai              │
+│     @@@@@@@@@@@@@@@@@       Role:        B.Tech Undergrad - Cyber Security │
+│     @@@           @@@       Education:   Vellore Institute of Technology   │
+│     @@@  (O)  (O) @@@                                                      │
+│     @@@     _     @@@       Toolchain:   Python, Flutter, React, C++       │
+│     @@@   \___/   @@@       Hardware:    Raspberry Pi, Microcontrollers    │
+│      @@@@@@@@@@@@@@@        OS:          Arch Linux, Kali Linux            │
+│       @@@@@@@@@@@@@                                                        │
+│                             Status:      Building, Hacking, Learning       │
+│                                                                            │
+╰────────────────────────────────────────────────────────────────────────────╯
