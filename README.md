@@ -43,7 +43,6 @@ Service detection performed. 1 host up, 0 excuses.
 ### `~$ tail -f /var/log/now.log`
 
 ```ini
-[building]  Flipper01 — custom 1S→5V power board + RP2040 BadUSB firmware
 [learning]  Linux internals for a from-scratch cyberdeck OS
 [shipping]  edge_defender live demo (100% wireless homelab)
 [reading]   Linux kernel + eBPF internals
