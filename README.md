@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════════
-     vishwak@flipper01 — profile README
+     vishwak@arch — profile README
      edit assets/terminal.svg (or regenerate it) to change the hero card
      ═══════════════════════════════════════════════════════════════════ -->
 
